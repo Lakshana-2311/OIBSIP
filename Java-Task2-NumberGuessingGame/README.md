@@ -20,3 +20,4 @@ A console-based Java game where the computer generates a random number between 1
 
 ## Author
 Lakshana V — Java Development Intern @ Oasis Infobyte
+## Screenshots ![Game Output](screenshot.png)
